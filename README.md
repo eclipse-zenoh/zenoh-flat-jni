@@ -82,7 +82,7 @@ documented in [PUBLISHING.md](PUBLISHING.md).
 
 ### Prerequisites
 
-- Rust — the version is pinned by `rust-toolchain.toml` (currently 1.97.1) and rustup installs it automatically
+- Rust — the version is pinned by `rust-toolchain.toml` (currently 1.100.1) and rustup installs it automatically
 - JDK 11+ (Gradle comes from the committed wrapper)
 - Android NDK r26 and `cargo-ndk` (for Android builds)
 
