@@ -2,6 +2,7 @@
 // uniform templates over hand-written Clippy idioms. Keep warnings strict for
 // every other lint while acknowledging the generator's known patterns.
 #![allow(
+    clippy::block_scrutinee,
     clippy::blocks_in_conditions,
     clippy::clone_on_copy,
     clippy::extra_unused_lifetimes,
