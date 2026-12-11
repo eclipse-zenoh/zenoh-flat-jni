@@ -4,7 +4,7 @@ This document describes how to set up zenoh-flat-jni for local development.
 
 ## Prerequisites
 
-- Rust — pinned by `rust-toolchain.toml` (currently 1.97.1); [rustup](https://rustup.rs/) installs that exact toolchain automatically, and CI and releases use the same one
+- Rust — pinned by `rust-toolchain.toml` (currently 1.100.1); [rustup](https://rustup.rs/) installs that exact toolchain automatically, and CI and releases use the same one
 - JDK 11+ (Gradle comes from the committed wrapper — use `./gradlew`)
 
 ## Standard Setup (Maven Central)
